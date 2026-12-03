@@ -1,40 +1,17 @@
-<div align="center">
-  <img src="./assets/hero-dark.svg#gh-dark-mode-only" alt="Sterlites AI Systems Stack" width="960" />
-  <img src="./assets/hero-light.svg#gh-light-mode-only" alt="Sterlites AI Systems Stack" width="960" />
-</div>
+Business consultant returning to systems design. After 20+ years across startups and Fortune 500s (walmart.com.mx, ex-CTO at Bemz, ex-VP at Delhivery), I build small, low-overhead Go runtimes and agent tooling—trading framework bloat for systems that pay for themselves.
 
-<br />
+### Selected Work
 
-I'm **Rohit Dwivedi (RDx)**, building low-overhead, deterministic AI agent infrastructure at **[Sterlites](https://sterlites.com)**. Everything here is engineered to run in production on constrained hardware without Python dependency bloat or runaway token bills.
+- **[RDxClaw](https://github.com/Sterlites/RDxClaw)** — Go autonomous agent runtime built to replace heavy Python/JS stacks. Targets `<10 MB` RAM and `<1s` startup on `$10` hardware ([specs](https://github.com/Sterlites/RDxClaw#readme)), with zero-dependency local BM25 retrieval, zero-polling SSE telemetry, turn-atomic compaction, and automatic provider failover.
+- **[SiteForensic](https://siteforensic.com)** — Web telemetry and agent preflight API settled via HTTP 402 (`x402` v2) USDC micropayments on Base Mainnet (from `$0.002`/call, no API keys). Fingerprints `3,230+` tech signatures with `<100ms` DNS/TLS profiling and audits `robots.txt` / `/llms.txt` before crawlers dispatch.
+- **[Sterlites](https://sterlites.com)** — Applied AI and systems design practice for startups and Fortune 500 teams across three continents ([about](https://sterlites.com/about)).
 
-### Currently Shipping
+### Writing
 
-| Layer | Project | Focus |
-| :--- | :--- | :--- |
-| **Core Runtime** | [`Sterlites/RDxClaw`](https://github.com/Sterlites/RDxClaw) | Go-native autonomous agent engine · local BM25 RAG · SSE Mission Control · provider failover |
-| **Skill Standard** | [`Sterlites/rdxclaw-skills`](https://github.com/Sterlites/rdxclaw-skills) | Modular `Skill.md` packages & community extensions for RDxClaw |
-| **Agent Commerce** | [`Sterlites/siteforensic-mcp`](https://github.com/Sterlites/siteforensic-mcp) | MCP & x402 (Base USDC) client tooling for [SiteForensic](https://siteforensic.tech) web telemetry |
-| **Governance** | [`Sterlites/agent-circuit-breaker`](https://github.com/Sterlites/agent-circuit-breaker) | Drop-in token-velocity circuit breakers & loop guards for LLM agents |
-| **Benchmarks** | [`Sterlites/agent-runtime-benchmarks`](https://github.com/Sterlites/agent-runtime-benchmarks) | Reproducible cold-start, RSS memory, and concurrency benchmarks (Go vs. Python/JS) |
-| **Field Notes** | [`Sterlites/agentic-architecture-notes`](https://github.com/Sterlites/agentic-architecture-notes) | Reference diagrams, `/llms.txt` patterns, and companion code for sterlites.com |
+- [AI Native: The OS of Startups](https://sterlites.com/blog/ai-native-the-os-of-startups) — AI-native gross-margin compression and failure-driven loops
+- [OpenClaw: Architecture & Security Risks](https://sterlites.com/blog/moltbot-local-first-ai-agents-guide-2026) — gateway isolation and plaintext API key exposure
+- Archive: [sterlites.com/blog](https://sterlites.com/blog)
 
 ---
 
-### Latest Architecture Research (Auto-Synced from sterlites.com)
-
-<!-- BLOG-POST-LIST:START -->
-- [Invisible Engine AI Coding Agents](https://sterlites.com/blog/invisible-engine-ai-coding-agents)
-- [Code Review Bottleneck Enterprise AI](https://sterlites.com/blog/code-review-bottleneck-enterprise-ai)
-- [The Day The Cloud Stood Still](https://sterlites.com/blog/the-day-the-cloud-stood-still)
-- [Asymmetry Of Discovery Autonomous AI Security](https://sterlites.com/blog/asymmetry-of-discovery-autonomous-ai-security)
-- [Paradox Of Purpose AI Labor Shock](https://sterlites.com/blog/paradox-of-purpose-ai-labor-shock)
-<!-- BLOG-POST-LIST:END -->
-
----
-
-<p align="center">
-  <a href="https://sterlites.com">Architecture Essays</a> ·
-  <a href="https://sterlites.com/llms.txt">/llms.txt</a> ·
-  <a href="https://siteforensic.tech">SiteForensic x402 API</a> ·
-  <a href="https://sterlites.com">Enterprise Advisory</a>
-</p>
+[sterlites.com](https://sterlites.com) · [siteforensic.com](https://siteforensic.com) · [LinkedIn](https://linkedin.com/in/sterlites) · [X (@rohit_dwivedi)](https://x.com/rohit_dwivedi) · [X (@siteforensic)](https://x.com/siteforensic)
