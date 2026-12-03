@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 472 192" width="472" height="192">
+  <defs>
+    <clipPath id="c4l"><rect x="1" y="1" width="470" height="190" rx="12"/></clipPath>
+    <linearGradient id="p4l" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e03e00" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e03e00" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#e03e00" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="470" height="190" rx="12" fill="#fafafa" stroke="#d0d7de" stroke-width="1.2"/>
+  <rect x="24" y="1" width="44" height="2" fill="#e03e00"/>
+
+  <text x="24" y="32" fill="#e03e00" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="600" letter-spacing="1.8">04 // DISPATCHES</text>
+  <text x="448" y="32" text-anchor="end" fill="#6e7781" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">READ ARCHIVE ↗</text>
+
+  <text x="24" y="68" fill="#0d1117" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="-0.5">Field Notes</text>
+  <text x="24" y="93" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Architecture teardowns on AI unit economics &amp; security.</text>
+
+  <line x1="24" y1="114" x2="448" y2="114" stroke="#d8dee4" stroke-width="1"/>
+
+  <text x="24" y="140" fill="#0d1117" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="600">→ AI Native: The OS of Startups</text>
+  <text x="24" y="164" fill="#24292f" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12">→ OpenClaw: Architecture &amp; Security Risks</text>
+
+  <g clip-path="url(#c4l)">
+    <rect x="-140" y="189" width="140" height="2" fill="url(#p4l)">
+      <animate attributeName="x" from="-140" to="480" dur="6.1s" begin="2.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
