@@ -23,7 +23,11 @@ I'm **Rohit Dwivedi (RDx)**, building low-overhead, deterministic AI agent infra
 ### Latest Architecture Research (Auto-Synced from sterlites.com)
 
 <!-- BLOG-POST-LIST:START -->
-- *Syncing latest posts from [sterlites.com/sitemap.xml](https://sterlites.com/sitemap.xml)...*
+- [Invisible Engine AI Coding Agents](https://sterlites.com/blog/invisible-engine-ai-coding-agents)
+- [Code Review Bottleneck Enterprise AI](https://sterlites.com/blog/code-review-bottleneck-enterprise-ai)
+- [The Day The Cloud Stood Still](https://sterlites.com/blog/the-day-the-cloud-stood-still)
+- [Asymmetry Of Discovery Autonomous AI Security](https://sterlites.com/blog/asymmetry-of-discovery-autonomous-ai-security)
+- [Paradox Of Purpose AI Labor Shock](https://sterlites.com/blog/paradox-of-purpose-ai-labor-shock)
 <!-- BLOG-POST-LIST:END -->
 
 ---
