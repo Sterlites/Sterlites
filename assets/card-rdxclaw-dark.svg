@@ -10,7 +10,7 @@
   <rect x="1" y="1" width="470" height="190" rx="12" fill="#0a0c10" stroke="#21262d" stroke-width="1.2"/>
   <rect x="24" y="1" width="44" height="2" fill="#ff4d00"/>
 
-  <text x="24" y="32" fill="#ff4d00" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="600" letter-spacing="1.8">01 // RUNTIME</text>
+  <text x="24" y="32" fill="#ff4d00" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="600" letter-spacing="1.8">03 // RUNTIME</text>
   <text x="448" y="32" text-anchor="end" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">GITHUB ↗</text>
 
   <text x="24" y="68" fill="#f0f3f6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="-0.5">RDxClaw</text>
@@ -35,3 +35,4 @@
     </rect>
   </g>
 </svg>
+
