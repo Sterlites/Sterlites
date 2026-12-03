@@ -1,17 +1,27 @@
-Business consultant returning to systems design. After 20+ years across startups and Fortune 500s (walmart.com.mx, ex-CTO at Bemz, ex-VP at Delhivery), I build small, low-overhead Go runtimes and agent tooling—trading framework bloat for systems that pay for themselves.
+<div align="center">
+  <img src="./assets/hero-dark.svg#gh-dark-mode-only" alt="Rohit Dwivedi — Sterlites Systems Design" width="100%" />
+  <img src="./assets/hero-light.svg#gh-light-mode-only" alt="Rohit Dwivedi — Sterlites Systems Design" width="100%" />
+</div>
 
-### Selected Work
+<p align="center">
+  <a href="https://github.com/Sterlites/RDxClaw"><img src="./assets/card-rdxclaw-dark.svg#gh-dark-mode-only" alt="RDxClaw — Go autonomous agent runtime" width="48.8%" /><img src="./assets/card-rdxclaw-light.svg#gh-light-mode-only" alt="RDxClaw — Go autonomous agent runtime" width="48.8%" /></a>&nbsp;&nbsp;<a href="https://siteforensic.com"><img src="./assets/card-siteforensic-dark.svg#gh-dark-mode-only" alt="SiteForensic — HTTP 402 web telemetry API" width="48.8%" /><img src="./assets/card-siteforensic-light.svg#gh-light-mode-only" alt="SiteForensic — HTTP 402 web telemetry API" width="48.8%" /></a>
+</p>
 
-- **[RDxClaw](https://github.com/Sterlites/RDxClaw)** — Go autonomous agent runtime built to replace heavy Python/JS stacks. Targets `<10 MB` RAM and `<1s` startup on `$10` hardware ([specs](https://github.com/Sterlites/RDxClaw#readme)), with zero-dependency local BM25 retrieval, zero-polling SSE telemetry, turn-atomic compaction, and automatic provider failover.
-- **[SiteForensic](https://siteforensic.com)** — Web telemetry and agent preflight API settled via HTTP 402 (`x402` v2) USDC micropayments on Base Mainnet (from `$0.002`/call, no API keys). Fingerprints `3,230+` tech signatures with `<100ms` DNS/TLS profiling and audits `robots.txt` / `/llms.txt` before crawlers dispatch.
-- **[Sterlites](https://sterlites.com)** — Applied AI and systems design practice for startups and Fortune 500 teams across three continents ([about](https://sterlites.com/about)).
+<br />
 
-### Writing
+**Practice** — [Sterlites](https://sterlites.com/about) advises startups and Fortune 500 teams across three continents on applied AI and systems design.
 
+**Selected Writing**
 - [AI Native: The OS of Startups](https://sterlites.com/blog/ai-native-the-os-of-startups) — AI-native gross-margin compression and failure-driven loops
 - [OpenClaw: Architecture & Security Risks](https://sterlites.com/blog/moltbot-local-first-ai-agents-guide-2026) — gateway isolation and plaintext API key exposure
-- Archive: [sterlites.com/blog](https://sterlites.com/blog)
+- Full archive at [sterlites.com/blog](https://sterlites.com/blog)
 
 ---
 
-[sterlites.com](https://sterlites.com) · [siteforensic.com](https://siteforensic.com) · [LinkedIn](https://linkedin.com/in/sterlites) · [X (@rohit_dwivedi)](https://x.com/rohit_dwivedi) · [X (@siteforensic)](https://x.com/siteforensic)
+<p align="center">
+  <a href="https://sterlites.com">sterlites.com</a> &nbsp;·&nbsp;
+  <a href="https://siteforensic.com">siteforensic.com</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/sterlites">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://x.com/rohit_dwivedi">X (@rohit_dwivedi)</a> &nbsp;·&nbsp;
+  <a href="https://x.com/siteforensic">X (@siteforensic)</a>
+</p>
